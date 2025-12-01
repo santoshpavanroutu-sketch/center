@@ -1,0 +1,42 @@
+body{background-image: url("https://education.sakshi.com/sites/default/files/images/2021/08/30/admissions-images-university_of_kalyani.jpg");
+background-attachment: fixed;
+background-repeat: no-repeat;
+background-size:cover ;}
+
+nav{display:flex;
+gap:40px;
+color:white;background-color: black;color:red;}
+header{display:flex;
+    margin-left: auto;
+    gap:20px;
+    color:white;
+}
+.container{position: relative;
+.absolute{position: absolute;
+    h1{text-align: center;color:black;}
+width: 600px;
+height:700px;
+top:100px;
+right:500px;
+bottom: 10px;
+border: 1px solid black;
+background-color: rgb(red, green, blue);
+
+}}
+
+div.sticky{
+    position: relative;
+    background-color: red;
+    border-radius: 1px;
+    padding-top: 10px;
+
+    
+
+}
+
+div.footer{display: grid;
+padding: 90px;margin-left: 100px; margin-right: 100px;
+margin-top: 90px;
+z-index: -1;
+padding-top: 50px;
+gap:30px;}
